@@ -29,7 +29,7 @@ $(function(){
 
 상단의 스크립트를 공통 코드에 추가하였으며,
 
-이를 활용하여, input 태그 안에, `data-placeholder` 속성을 추가합니다. 또한 `html5` 를 지원하기 위하여 placeholder의 값을 같은 값으로 설정합니다.
+이를 활용하여, input 태그 안에, `data-placeholder` 속성을 추가합니다. 또한 `html5` 를 지원하기 위하여 `placeholder`의 값을 같은 값으로 설정합니다.
 
 ### example
 ``` HTML
