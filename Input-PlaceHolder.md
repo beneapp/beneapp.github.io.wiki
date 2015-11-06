@@ -20,7 +20,7 @@ $(function(){
 	    }else if(nameAttr == 'loginPasswd'){
 	    	ph = '비밀번호 입력';
 	    }else{
-	    	ph = '';
+	    	return;
 	    }
 	    input.val(ph);
 	    input.attr('placeholder', ph);
