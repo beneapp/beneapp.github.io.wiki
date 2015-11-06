@@ -3,4 +3,4 @@
 * [[VIM]]
 * [[home]]
 * [[CSS Validator]]
- *[[Input PlaceHolder]]
+* [[Input PlaceHolder]]
