@@ -33,5 +33,6 @@ $(function(){
 
 ### example
 ``` HTML
-<input type="text" id="searchKeywordVal" name="searchKeywordVal" data-placeholder="검색어 입력" placeholder="검색어 입력" />
+<input type="text" id="searchKeywordVal" name="searchKeywordVal" 
+data-placeholder="검색어 입력" placeholder="검색어 입력" />
 ```
