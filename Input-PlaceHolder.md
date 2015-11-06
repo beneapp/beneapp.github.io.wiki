@@ -1,9 +1,8 @@
-* Input PlaceHolder
+# Input PlaceHolder
 
 placeholde 속성은 `HTML5` 에서 지원됩니다. 
 
 HTML4 버전에서 사용하기 위하여 jquery로 처리합니다. 
-
 
 ``` javascript
 $(function(){
@@ -25,5 +24,14 @@ $(function(){
       }
     });
   });
-	});
+});
+```
+
+상단의 스크립트를 공통 코드에 추가하였으며,
+
+이를 활용하여, input 태그 안에, `data-placeholder` 속성을 추가합니다. 또한 `html5` 를 지원하기 위하여 placeholder의 값을 같은 값으로 설정합니다.
+
+### example
+``` HTML
+<input type="text" id="searchKeywordVal" name="searchKeywordVal" data-placeholder="검색어 입력" placeholder="검색어 입력" />
 ```
