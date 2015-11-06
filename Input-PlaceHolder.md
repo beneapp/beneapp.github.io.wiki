@@ -4,6 +4,56 @@ placeholde 속성은 `HTML5` 에서 지원됩니다.
 
 HTML4 버전에서 사용하기 위하여 jquery로 처리합니다. 
 
+그냥 placeholder 값을 jquery 에서 처리해버리자. 
+
+``` Javascript
+$(function(){
+	  var inputs = $("input[name]");
+	  inputs.each(function(){		  
+	    var input = $(this);
+	    var ph;
+	    var nameAttr = input.attr('name');
+	    if(nameAttr == 'searchKeywordVal'){
+	    	ph = '검색어 입력';	    
+	    }else if(nameAttr == 'loginId'){
+	    	ph = '아이디 입력';
+	    }else if(nameAttr == 'loginPasswd'){
+	    	ph = '비밀번호 입력';
+	    }else{
+	    	ph = '';
+	    }
+	    input.val(ph);
+	    input.attr('placeholder', ph);
+	    if(input[0].type  == "password") {
+	      input.data("ispassword", "true");
+	      input[0].type = "text";
+	    }
+	    input.focus(function(){
+	      var input = $(this);
+	      if(input.val() == ph){
+	        input.val("");
+	        if(input.data("ispassword") == "true"){
+	          input[0].type = "password";
+	        }
+	      }
+	    });
+	    input.blur(function(){
+		  	var input = $(this);
+			if(input.val() == ""){
+				input.val(ph);
+				if(input[0].type  == "password") {
+				  input.data("ispassword", "true");
+				  input[0].type = "text";
+				}
+			}
+		});
+	  });
+});
+```
+
+
+--- 
+`이하 사용 안함`
 ``` javascript
 $(function(){
 	  var inputs = $("input[data-placeholder]");
