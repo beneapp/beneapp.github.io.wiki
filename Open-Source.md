@@ -10,7 +10,7 @@
 * RxJava
 * RxAndroid
 * Timber
-* Picasso
+* Picasso (http://square.github.io/picasso/)
 * Gson (https://github.com/google/gson)
 * OkHttp (http://square.github.io/okhttp/)
 * Okio (https://github.com/square/okio)
