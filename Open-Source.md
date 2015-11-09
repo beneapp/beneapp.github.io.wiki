@@ -11,8 +11,8 @@
 * RxAndroid
 * Timber
 * Picasso
-* Gson
-* OkHttp
+* Gson (https://github.com/google/gson)
+* OkHttp (http://square.github.io/okhttp/)
 * Okio (https://github.com/square/okio)
 * BottomSheet
 * Calligraphy
