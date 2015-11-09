@@ -13,7 +13,7 @@
 * Picasso
 * Gson
 * OkHttp
-* Okio {{https://github.com/square/okio}}
+* [Okio](https://github.com/square/okio)
 * BottomSheet
 * Calligraphy
 * PhotoView
