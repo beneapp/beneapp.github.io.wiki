@@ -1,4 +1,4 @@
-* [[블로그일기]]
+* [[블로그 일기]]
 * [[Android Studio]]
 * [[Open Source]]
 * [[Log]]
